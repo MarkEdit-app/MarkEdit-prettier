@@ -33,6 +33,8 @@
   padding: 0 12px 0 14px;
   border-bottom: 1px solid var(--border-color);
   background: var(--toolbar-background);
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .markedit-prettier-header strong {
@@ -62,7 +64,7 @@
   user-select: none;
 }
 
-.markedit-prettier-actions button:hover {
+.markedit-prettier-actions button:active {
   background: var(--button-hover-background);
 }
 
@@ -72,7 +74,7 @@
   background: #1473e6;
 }
 
-.markedit-prettier-actions button[data-action='apply']:hover {
+.markedit-prettier-actions button[data-action='apply']:active {
   background: #0867d1;
 }
 
