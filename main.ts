@@ -22,6 +22,8 @@ MarkEdit.addMainMenuItem({
 
     if (prettified !== original) {
       showDiff(editorView, original, prettified);
+    } else if (typeof MarkEdit.playSystemBeep === 'function') {
+      MarkEdit.playSystemBeep();
     }
   }
 });
