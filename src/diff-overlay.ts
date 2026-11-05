@@ -1,5 +1,5 @@
 import { FileDiff } from '@pierre/diffs';
-import type { EditorView } from '@codemirror/view';
+import { EditorView } from '@codemirror/view';
 import { MarkEdit } from 'markedit-api';
 import overlayCSS from './diff-overlay.css?inline';
 
@@ -135,8 +135,14 @@ export function showDiff(editorView: EditorView, original: string, prettified: s
     }
 
     MarkEdit.editorAPI.setText(prettified);
-    MarkEdit.editorAPI.setSelections([{ from: 0, to: 0 }]);
-    MarkEdit.editorView.scrollDOM.scrollTo({ top: 0 });
+    editorView.dispatch({
+      selection: { anchor: 0 },
+      effects: EditorView.scrollIntoView(0, {
+        y: 'start',
+        yMargin: 0,
+      }),
+    });
+
     close();
   });
 
