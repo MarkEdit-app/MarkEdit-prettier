@@ -453,13 +453,13 @@ lru_map@0.4.1:
   resolved "https://ms-feed-17.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/lru_map/-/lru_map-0.4.1.tgz#f7b4046283c79fb7370c36f8fca6aee4324b0a98"
   integrity sha1-97QEYoPHn7c3DDb4/Kau5DJLCpg=
 
-"markedit-api@https://github.com/MarkEdit-app/MarkEdit-api#v0.30.0":
-  version "0.30.0"
-  resolved "https://github.com/MarkEdit-app/MarkEdit-api#7b977ce308b57d4a9201147201e2db0394c638d3"
+"markedit-api@https://github.com/MarkEdit-app/MarkEdit-api#v0.38.0":
+  version "0.38.0"
+  resolved "https://github.com/MarkEdit-app/MarkEdit-api#3f8f22bcb1067c00e1c22ae425a06ed8da710d89"
 
-"markedit-vite@https://github.com/MarkEdit-app/MarkEdit-vite#v0.5.0":
-  version "0.4.0"
-  resolved "https://github.com/MarkEdit-app/MarkEdit-vite#4461f569c8b7184598021442445579cf2723af5b"
+"markedit-vite@https://github.com/MarkEdit-app/MarkEdit-vite#v0.6.0":
+  version "0.6.0"
+  resolved "https://github.com/MarkEdit-app/MarkEdit-vite#c78db6f15691262076293522ba4283d260110fa2"
 
 mdast-util-to-hast@^13.0.0:
   version "13.2.1"
