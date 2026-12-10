@@ -82,6 +82,12 @@ export function showDiff(editorView: EditorView, original: string, prettified: s
   const resizeObserver = new ResizeObserver(positionOverlay);
   resizeObserver.observe(editorElement);
 
+  const scrollToStart = EditorView.scrollIntoView(
+    0,
+    { y: 'start', yMargin: 0 },
+  );
+
+  let applied = false;
   let closing = false;
   let cleanedUp = false;
   const close = () => {
@@ -105,7 +111,15 @@ export function showDiff(editorView: EditorView, original: string, prettified: s
       style.remove();
       if (closeDiffHandler === close) {
         closeDiffHandler = undefined;
-        MarkEdit.editorView.focus();
+        const activeEditor = MarkEdit.editorView;
+        activeEditor.focus();
+
+        // WebKit can scroll to the old DOM selection when the editor regains focus
+        const selection = editorView.state.selection.main;
+        if (applied && activeEditor === editorView && selection.empty && selection.head === 0) {
+          editorView.scrollDOM.scrollTop = 0;
+          editorView.dispatch({ effects: editorView.scrollSnapshot() });
+        }
       }
     };
 
@@ -135,15 +149,14 @@ export function showDiff(editorView: EditorView, original: string, prettified: s
       return;
     }
 
-    MarkEdit.editorAPI.setText(prettified);
+    // Reset the caret in the same update so MarkEdit cannot queue a scroll to the old selection
     editorView.dispatch({
+      changes: { from: 0, to: editorView.state.doc.length, insert: prettified },
       selection: { anchor: 0 },
-      effects: EditorView.scrollIntoView(0, {
-        y: 'start',
-        yMargin: 0,
-      }),
+      effects: scrollToStart,
     });
 
+    applied = true;
     close();
   });
 
