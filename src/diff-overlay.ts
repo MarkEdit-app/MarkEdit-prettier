@@ -69,6 +69,7 @@ export function showDiff(editorView: EditorView, original: string, prettified: s
     diffIndicators: 'classic',
     disableFileHeader: true,
     overflow: 'wrap',
+    tokenizeMaxLineLength: 0,
     unsafeCSS: '[data-gutter] { -webkit-user-select: none; user-select: none; }',
   });
 

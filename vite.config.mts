@@ -14,7 +14,7 @@ export default defineConfig({
         replacement: fileURLToPath(new URL('./src/pierre-themes.ts', import.meta.url)),
       },
       {
-        find: /^shiki(?:\/wasm)?$/,
+        find: /^shiki(?:\/(?:wasm|langs))?$/,
         replacement: fileURLToPath(new URL('./src/shiki.ts', import.meta.url)),
       },
     ],

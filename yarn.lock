@@ -68,28 +68,39 @@
   resolved "https://ms-feed-25.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/@oxc-project/types/-/types-0.142.0.tgz#0b4bd7841ef3dd267a69184b97452cc0b313fb52"
   integrity sha1-C0vXhB7z3SZ6aRhLl0UswLMT+1I=
 
-"@pierre/diffs@^1.3.5":
-  version "1.3.5"
-  resolved "https://ms-feed-25.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/@pierre/diffs/-/diffs-1.3.5.tgz#84447e26aae21dfdd11149e9b238c22c5cadd788"
-  integrity sha1-hER+JqriHf3REUnpsjjCLFyt14g=
+"@pierre/diffs@^1.7.3":
+  version "1.7.3"
+  resolved "https://registry.yarnpkg.com/@pierre/diffs/-/diffs-1.7.3.tgz#1a89ad51d496459b0462219b89d40137d3b8c136"
+  integrity sha512-hWrOIKrfivPdzGsimfV5aCNXvaIH6OkI9LKUbSKEf9jNCb89zL5OI2NOOEEaHnZH2CzwtlEXgjPs1QGn4Oy3fQ==
   dependencies:
-    "@pierre/theme" "2.0.0"
-    "@pierre/theming" "1.0.1"
-    "@shikijs/transformers" "^3.0.0 || ^4.0.0"
+    "@pierre/highlights" "0.7.0"
+    "@pierre/patches" "0.0.1"
+    "@pierre/theme" "2.1.0"
+    "@pierre/theming" "1.0.2"
     diff "9.0.0"
     hast-util-to-html "9.0.5"
     lru_map "0.4.1"
     shiki "^3.0.0 || ^4.0.0"
 
-"@pierre/theme@2.0.0":
-  version "2.0.0"
-  resolved "https://ms-feed-12.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/@pierre/theme/-/theme-2.0.0.tgz#492924128fe652c0096622fe0d89558ba66ce5fa"
-  integrity sha1-SSkkEo/mUsAJZiL+DYlVi6Zs5fo=
+"@pierre/highlights@0.7.0":
+  version "0.7.0"
+  resolved "https://registry.yarnpkg.com/@pierre/highlights/-/highlights-0.7.0.tgz#fff82588d498fb65237b45161f5dd667c9836993"
+  integrity sha512-ALiK8nPxIRwgJbQonY4xNxIpakVidT9WYsYZ55JQVlI9jGGdpWB/tvllzseU1TMQTxfmJhOT2UISFz2agL2fEw==
 
-"@pierre/theming@1.0.1":
-  version "1.0.1"
-  resolved "https://ms-feed-12.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/@pierre/theming/-/theming-1.0.1.tgz#79601332d7985b5f37ceebe20399a15ededa6809"
-  integrity sha1-eWATMteYW183zuviA5mhXt7aaAk=
+"@pierre/patches@0.0.1":
+  version "0.0.1"
+  resolved "https://registry.yarnpkg.com/@pierre/patches/-/patches-0.0.1.tgz#7e9a60721cce033d97d50e08668b004243c31b3a"
+  integrity sha512-NycJQVQNuqmBdr7u1LsUcmkiIz1fRm9xhWZyRbm21oJYd0MVVCa45t9Lsuj5IKrTMBonxOuh4LMv+R3BpL4bmQ==
+
+"@pierre/theme@2.1.0":
+  version "2.1.0"
+  resolved "https://registry.yarnpkg.com/@pierre/theme/-/theme-2.1.0.tgz#4ee1e463724981c48dbb31536ec16ef3c9e2e439"
+  integrity sha512-GIE3AD8eqUlZN2sFrMmp9gt+rNZsT+EhrdwB0KmLcwkqunrp2jU2j14SeAb64Ol/srWo4rHyNaWf20+bPzFbvg==
+
+"@pierre/theming@1.0.2":
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/@pierre/theming/-/theming-1.0.2.tgz#2b295f2d637f9dd75e43fbacbb6cdb7105fc57a1"
+  integrity sha512-RmXLLqtx31UGcR8kZyO5hGAQ1EXz6loT1Cu0BFAGsbnBboIxp2BlomkLfWyvdT4WZXnBGyu25onL1gKpFQuSUw==
 
 "@rolldown/binding-android-arm64@1.2.2":
   version "1.2.2"
@@ -217,14 +228,6 @@
   dependencies:
     "@shikijs/types" "4.4.3"
 
-"@shikijs/transformers@^3.0.0 || ^4.0.0":
-  version "4.4.3"
-  resolved "https://ms-feed-2.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/@shikijs/transformers/-/transformers-4.4.3.tgz#18869d95b0e2656fa7ae98350e09408c57585018"
-  integrity sha1-GIadlbDiZW+nrpg1DglAjFdYUBg=
-  dependencies:
-    "@shikijs/core" "4.4.3"
-    "@shikijs/types" "4.4.3"
-
 "@shikijs/types@4.4.3":
   version "4.4.3"
   resolved "https://ms-feed-12.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/@shikijs/types/-/types-4.4.3.tgz#019aff19f0cbfb21642c59f6f8432ced74e27b45"
@@ -340,6 +343,11 @@ fsevents@~2.3.3:
   resolved "https://ms-feed-25.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/fsevents/-/fsevents-2.3.3.tgz#cac6407785d03675a2a5e1a5305c697b347d90d6"
   integrity sha1-ysZAd4XQNnWipeGlMFxpezR9kNY=
 
+globals@^17.14.0:
+  version "17.15.0"
+  resolved "https://registry.yarnpkg.com/globals/-/globals-17.15.0.tgz#7d310b41777bcaa28fd4dfe893d6cf0c9250ca49"
+  integrity sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==
+
 hast-util-to-html@9.0.5, hast-util-to-html@^9.0.5:
   version "9.0.5"
   resolved "https://ms-feed-2.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/hast-util-to-html/-/hast-util-to-html-9.0.5.tgz#ccc673a55bb8e85775b08ac28380f72d47167005"
@@ -453,13 +461,17 @@ lru_map@0.4.1:
   resolved "https://ms-feed-17.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/lru_map/-/lru_map-0.4.1.tgz#f7b4046283c79fb7370c36f8fca6aee4324b0a98"
   integrity sha1-97QEYoPHn7c3DDb4/Kau5DJLCpg=
 
-"markedit-api@https://github.com/MarkEdit-app/MarkEdit-api#v0.38.0":
-  version "0.38.0"
-  resolved "https://github.com/MarkEdit-app/MarkEdit-api#3f8f22bcb1067c00e1c22ae425a06ed8da710d89"
+markedit-api@^0.45.0:
+  version "0.45.0"
+  resolved "https://registry.yarnpkg.com/markedit-api/-/markedit-api-0.45.0.tgz#724515575e67e66d86dc735dcf0ea1b4c5ed7d9b"
+  integrity sha512-uWbqq1SnV0p9M9ZBO+dhWKjmurUH3EiB3SPs9cvXQc+S2OPNmSOFSEZQ7DNDD5RuXHL7cJfoB4UZv8eGT1fvfw==
 
-"markedit-vite@https://github.com/MarkEdit-app/MarkEdit-vite#v0.6.0":
-  version "0.6.0"
-  resolved "https://github.com/MarkEdit-app/MarkEdit-vite#c78db6f15691262076293522ba4283d260110fa2"
+markedit-vite@^0.7.0:
+  version "0.7.0"
+  resolved "https://registry.yarnpkg.com/markedit-vite/-/markedit-vite-0.7.0.tgz#015e76e302f362ddc608547a702f5df79e86d049"
+  integrity sha512-t5GRvJJxJhi7J3JDcffIVWDzNMnPGW3joWgJCR9Dw3oymDU2OqjTonOFdu0Jls7LXDLwGQUE+tEQieOPMkhnfA==
+  dependencies:
+    globals "^17.14.0"
 
 mdast-util-to-hast@^13.0.0:
   version "13.2.1"
@@ -559,10 +571,10 @@ postcss@^8.5.23:
     picocolors "^1.1.1"
     source-map-js "^1.2.1"
 
-prettier@^3.9.6:
-  version "3.9.6"
-  resolved "https://ms-feed-17.pkgs.visualstudio.com/1es-public/_packaging/npm-public/npm/registry/prettier/-/prettier-3.9.6.tgz#b3ea5146515d40fc53f18aa63f74dfab1e10dbf6"
-  integrity sha1-s+pRRlFdQPxT8YqmP3Tfqx4Q2/Y=
+prettier@^3.10.2:
+  version "3.10.2"
+  resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
+  integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
 
 property-information@^7.0.0:
   version "7.2.0"

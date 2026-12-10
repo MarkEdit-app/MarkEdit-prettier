@@ -14,14 +14,14 @@
     "@codemirror/view": "^6.0.0",
     "@lezer/markdown": "^1.0.0",
     "@types/node": "^22.0.0",
-    "markedit-api": "https://github.com/MarkEdit-app/MarkEdit-api#v0.38.0",
-    "markedit-vite": "https://github.com/MarkEdit-app/MarkEdit-vite#v0.6.0",
+    "markedit-api": "^0.45.0",
+    "markedit-vite": "^0.7.0",
     "typescript": "^5.0.0",
     "vite": "^8.0.0",
     "vite-plugin-singlefile": "^2.3.3"
   },
   "dependencies": {
-    "@pierre/diffs": "^1.3.5",
-    "prettier": "^3.9.6"
+    "@pierre/diffs": "^1.7.3",
+    "prettier": "^3.10.2"
   }
 }
